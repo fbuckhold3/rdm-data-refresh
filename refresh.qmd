@@ -12,7 +12,9 @@ pre-computed milestone medians to the `app_cache` REDCap record so that
 all IMSLU apps can load them in \~1 second at startup instead of
 recomputing from scratch (\~25 seconds).
 
-Schedule this content to run every 30–60 minutes on Posit Connect Cloud.
+Scheduled to run daily on Posit Connect Cloud. (Cohort milestone medians
+move slowly, so a daily refresh is ample; apps read the cached copy and
+tolerate it being up to ~36 h old.)
 
 ```{r}
 #| label: setup
